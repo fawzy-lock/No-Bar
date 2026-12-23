@@ -1,0 +1,32 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.fawzy_lock_Hawsh.twa",
+      "sha256_cert_fingerprints": [
+        "EC:E2:8A:96:EF:03:D2:9E:8B:E5:4A:93:F1:EB:68:16:A3:B7:14:61:EF:52:FC:02:48:E9:40:82:0B:24:26:3A"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.fawzy_lockP.twa",
+      "sha256_cert_fingerprints": [
+        "53:26:46:C1:03:DA:7D:9D:79:9C:B1:DD:D0:55:BB:7B:80:1A:85:7D:28:44:CF:C5:14:48:5A:51:98:50:20:9C"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.fawzy_lock1.twa",
+      "sha256_cert_fingerprints": [
+        "80:6C:A1:06:5A:57:30:F3:98:B6:33:7E:62:03:30:36:A6:32:C1:80:12:26:C1:F3:10:6F:97:40:6D:A6:1F:5E"
+      ]
+    }
+  }
+]
